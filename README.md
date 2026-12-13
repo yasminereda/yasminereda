@@ -1,19 +1,29 @@
-# 💫 About Me:
+### Hi, I'm Yasmine Reda 👋
 
-Front-End Developer with hands-on experience building responsive websites using  
-HTML, CSS, JavaScript, and WordPress (Elementor).
+**WordPress Developer** building fast, responsive corporate and e-commerce websites with WordPress, Elementor Pro and WooCommerce, plus custom CSS, JavaScript and PHP where a builder falls short.
 
-- 🔭 Working on Front-End & WordPress projects
-- 🌱 Currently learning PHP for WordPress customization 
-- 💬 Ask me about HTML, CSS, JavaScript, WordPress  
+[![Portfolio](https://img.shields.io/badge/Portfolio-yasminereda.com-173B32?style=for-the-badge)](https://yasminereda.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yasminereda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasminereda/)
+[![Email](https://img.shields.io/badge/Email-info%40yasminereda.com-B8A77A?style=for-the-badge)](mailto:info@yasminereda.com)
 
+#### What I work on
+- Corporate websites in English and Arabic (RTL), designed and built end to end
+- WooCommerce stores with custom shipping, checkout and tax rules in PHP
+- Figma to WordPress builds that match the design on desktop, tablet and mobile
+- Speed and on-page SEO: LiteSpeed Cache, Rank Math, Google Search Console
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasmine-al-farghaly-651397226) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yasmenareda69@gmail.com) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/#) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1BcU5iWZhz/)
+Case studies: [yasminereda.com/projects](https://yasminereda.com/projects/)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+#### Tech
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![ACF](https://img.shields.io/badge/ACF-00808F?style=flat-square)
+![WPML](https://img.shields.io/badge/WPML-33879E?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
