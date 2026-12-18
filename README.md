@@ -1,6 +1,6 @@
 ### Hi, I'm Yasmine Reda 👋
 
-**WordPress Developer** building fast, responsive corporate and e-commerce websites with WordPress, Elementor Pro and WooCommerce, plus custom CSS, JavaScript and PHP where a builder falls short.
+**Web Developer** specializing in WordPress and WooCommerce, building fast, responsive corporate and e-commerce websites with Elementor Pro, plus custom CSS, JavaScript and PHP where a builder falls short.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yasminereda.com-173B32?style=for-the-badge)](https://yasminereda.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yasminereda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasminereda/)
